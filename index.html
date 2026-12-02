@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Section: Web Development I | Project: Personal Portfolio | Page: Home -->
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header>
+    <h1>My Portfolio</h1>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h2>Hello, I'm Kanak Sagar</h2>
+      <p>I am a student learning web development and building my first websites.</p>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="images/profile.jpg" alt="Kanak Sagar" class="profile-image">
+      <p>
+        I enjoy learning about technology and creating simple, useful websites.
+        I am currently practising HTML and CSS.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <ul>
+        <li><strong>My First Webpage:</strong> A simple page made with HTML.</li>
+        <li><strong>Class Timetable:</strong> A timetable displayed using a table.</li>
+        <li><strong>Portfolio Website:</strong> A page introducing me and my work.</li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>My Skills</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Skill</th>
+            <th>Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>HTML</td><td>Beginner</td></tr>
+          <tr><td>CSS</td><td>Beginner</td></tr>
+          <tr><td>JavaScript</td><td>Learning</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email"
+               placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message"
+                  placeholder="Write your message" required></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kanak Sagar</p>
+  </footer>
+</body>
+</html>
